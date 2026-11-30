@@ -34,18 +34,15 @@ dlistint_t *add_dnodeint_end(dlistint_t **head, const int n)
 
 	if (*head == NULL)
 	{
-		if (*head != NULL)
-			(*head)->prev = new;
-
 		*head = new;
 		return (new);
 	}
 	while (last->next != NULL)
 	{
-		if (last->next == NULL)
-			last->prev = last->next;
 		last = last->next;
 	}
+
+	new->prev = last;
 	last->next = new;
 	return (new);
 }
