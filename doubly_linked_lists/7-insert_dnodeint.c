@@ -24,6 +24,11 @@ dlistint_t *insert_dnodeint_at_index(dlistint_t **h, unsigned int idx, int n)
 		tmp = tmp->next;
 	}
 	i = n;
+	if (n < 0)
+	{
+		n = (-(n + 1) + 1);
+		printf("-%d", n);
+	}
 	n = tmp->n;
 	return (tmp);
 }
