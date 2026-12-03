@@ -1,0 +1,12 @@
+CLEAR
+CLEAR
+ADD a 1 x
+ADD b 2 y
+CLEAR
+CLEAR
+ADD a 3 z
+DEL a
+DEL a
+CLEAR
+ADD c 4 w
+EXIT
